@@ -1,0 +1,15 @@
+// app.post("/signup", async (req, res) => {
+//     const userData = req.body;
+//     const newUser = new UserModel(userData);
+//     await newUser.save();
+//     res.status(201).json(newUser); 
+    
+// });
+
+// app.post("/login",async(req,res)=>
+// {
+//   const user=req.body;
+//   const User=new UserModel(user);
+//   await User.save();
+//   res.status(201).json(User);
+// })

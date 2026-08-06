@@ -1,0 +1,7 @@
+class HeroineDemo
+{
+ public static void main(String args[])
+ {
+  Heroine.TRISHA.act();
+ }
+}

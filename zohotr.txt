@@ -1,0 +1,29 @@
+Write a program to find the sum of all the elements in an array of integers.
+
+Write a program to find the largest element in an array of integers.
+
+Write a program to find the average of all the elements in an array of doubles.
+
+Write a program to print the elements of an array of strings in reverse order.
+
+Write a program to print the first 10 numbers of the Fibonacci sequence.
+
+
+string
+
+
+Write a program to reverse a given string without using any built-in function.
+
+Write a program to find the length of the longest substring without repeating characters in a given string.
+
+Write a program to count the number of words in a given string.
+
+Write a program to find the most frequent character in a given string.
+
+Write a program to check if two given strings are anagrams or not.
+
+Write a program to remove all the white spaces from a given string.
+
+Write a program to capitalize the first letter of each word in a given string.
+
+Write a program to find the first non-repeated character in a given string.

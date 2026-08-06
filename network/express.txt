@@ -1,0 +1,30 @@
+const express=require('express');
+const app=express();
+const  mongoose = require('mongoose');
+const Model=require('./index.js');
+const cors=require('cors');
+app.use(cors());
+
+app.use(express.json());
+ mongoose.connect("mongodb+srv://sudar:sudar123@cluster0.brpgvku.mongodb.net/NewDb?retryWrites=true&w=majority");
+
+app.get("/getUser",async(req,res)=>
+{
+    try {
+        const results = await Model.find({});
+        res.status(200).json(results);
+      } 
+      catch (error) {
+        console.error(error);
+        res.status(500).json({ error: 'Internal Server Error' })
+      }
+})
+app.post("/createUser", async(req,res)=>
+{
+  const user=req.body;
+  const  newUser=new Model(user);
+  await newUser.save();
+  res.json(user);
+})
+
+app.listen(4000,()=> console.log("server started in port 4000")  )

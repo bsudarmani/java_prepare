@@ -1,0 +1,58 @@
+import {Link} from 'react-router-dom';
+import { useState } from 'react';
+import axios from 'axios';
+import { useNavigate } from 'react-router-dom';
+const Signup=()=>
+{
+    const [name,setname]=useState();
+    const [email,setemail]=useState();
+    const [pass,setpass]=useState();
+    const navigate=useNavigate();
+    const handleclick=(e)=>
+    {
+     e.preventDefault();
+      axios.post('/register',{
+        name,
+        email,
+        pass
+      }).then(result => console.log(result)).catch(err =>  console.log(err));
+      navigate('/login')
+    }
+    return(
+    // <div>
+    // <div className="d-flex justify-content-center align-items-center min-vh-100 center-form ">
+    //   <div className="col-md-6">
+    //     <form  onSubmit={handleclick} className='bg-primary'>
+    //       <h2 className="text-center">Sign Up</h2>
+    //       <div className="form-group">
+    //         <label htmlFor="username">Username</label>
+    //         <input type="text" className="form-control" id="username" 
+    //         placeholder="Enter your username"
+    //         onChange={(e)=>setname(e.target.value)} />
+    //       </div>
+    //       <div className="form-group">
+    //         <label htmlFor="email">Email</label>
+    //         <input type="email" className="form-control" id="email"
+    //          placeholder="Enter your email" 
+    //          onChange={(e)=>setemail(e.target.value)}/>
+    //       </div>
+    //       <div className="form-group">
+    //         <label htmlFor="password">Password</label>
+    //         <input type="password" className="form-control" id="password"
+    //          placeholder="Enter your password"
+    //          onChange={(e)=>setpass(e.target.value)} />
+    //       </div>
+    //       <button type="submit" className="btn btn-primary btn-block">Sign Up</button>
+    //     </form>
+    //     <p>Already have an accont</p>
+    //     <Link to='/login' className='btn btn-success btn-lg border-light'>Login</Link>
+    //   </div> 
+    // </div>
+    //     </div>
+    <div>
+      <h1 className='text-primary'>hiio </h1>
+    </div>
+    )
+}
+
+export default Signup;
